@@ -1,0 +1,7 @@
+--maus changed state--
+--neustart--
+--pause--
+---(brauchtstart/neustart)--
+--anfangsrichtung--
+--weitere rules--
+--skip to frame -.- --
